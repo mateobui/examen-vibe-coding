@@ -2,7 +2,7 @@
 
 Matéo Bui
 
-**Mon site en ligne** : https://mateobui/examen-vibe-coding/
+**Mon site en ligne** : https://mateobui.github.io/examen-vibe-coding/
 
 ---
 
